@@ -1,9 +1,9 @@
 {
-  "versionCode": 2002601,
-  "versionName": "0.26.1",
-  "apkUrl": "https://github.com/follettorobotics/smoothie-distribution-gen2/releases/download/v0.26.1/app-release.apk",
-  "sha256": "6052d699fae41c41068802f20ceca627c8cdc0d7e6e89c53866167b240ecf3a7",
+  "versionCode": 2002602,
+  "versionName": "0.26.2",
+  "apkUrl": "https://github.com/follettorobotics/smoothie-distribution-gen2/releases/download/v0.26.2/app-release.apk",
+  "sha256": "9c3afca4c86ee62983dc7429203b4e547bfd304502a6f9019bad45e6ab333eb1",
   "minVersionCode": 1,
-  "releaseNotes": "비밀번호 입력 화면에서 숫자 키와 지우기 키를 누르면 키 소리가 납니다.",
-  "releasedAt": "2026-11-16T01:00:01Z"
+  "releaseNotes": "USB로 내보낸 설정, 레시피, 로그 파일이 0바이트로 저장될 수 있던 문제를 수정했습니다.",
+  "releasedAt": "2026-12-15T07:49:33Z"
 }

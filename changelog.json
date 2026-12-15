@@ -1,6 +1,15 @@
 {
   "releases": [
     {
+      "versionName": "0.26.2",
+      "versionCode": 2002602,
+      "releasedAt": "2026-12-15T07:49:33Z",
+      "notes": {
+        "ko": "USB로 내보낸 설정, 레시피, 로그 파일이 0바이트로 저장될 수 있던 문제를 수정했습니다.",
+        "en": "Fixed settings, recipe and log files sometimes being saved as 0 bytes when exported to USB."
+      }
+    },
+    {
       "versionName": "0.26.1",
       "versionCode": 2002601,
       "releasedAt": "2026-11-16T01:00:01Z",
