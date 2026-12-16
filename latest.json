@@ -1,9 +1,9 @@
 {
-  "versionCode": 2002602,
-  "versionName": "0.26.2",
-  "apkUrl": "https://github.com/follettorobotics/smoothie-distribution-gen2/releases/download/v0.26.2/app-release.apk",
-  "sha256": "9c3afca4c86ee62983dc7429203b4e547bfd304502a6f9019bad45e6ab333eb1",
+  "versionCode": 2002603,
+  "versionName": "0.26.3",
+  "apkUrl": "https://github.com/follettorobotics/smoothie-distribution-gen2/releases/download/v0.26.3/app-release.apk",
+  "sha256": "60f10b1824410f5cddc2b7b9d1844e3674cb1db7f0a4e56c4d031d654cb83675",
   "minVersionCode": 1,
-  "releaseNotes": "USB로 내보낸 설정, 레시피, 로그 파일이 0바이트로 저장될 수 있던 문제를 수정했습니다.",
-  "releasedAt": "2026-12-15T07:49:33Z"
+  "releaseNotes": "다른 기기의 설정 백업을 가져올 때 이 기기에 등록된 이미지와 영상이 삭제되던 문제를 수정했습니다. 백업에 설정되지 않은 이미지 항목은 이 기기의 이미지를 그대로 사용합니다.",
+  "releasedAt": "2026-12-16T01:03:05Z"
 }
