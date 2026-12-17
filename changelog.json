@@ -1,6 +1,15 @@
 {
   "releases": [
     {
+      "versionName": "0.26.5",
+      "versionCode": 2360599,
+      "releasedAt": "2026-12-17T01:13:04Z",
+      "notes": {
+        "ko": "- 레시피가 칼날을 내린 거리보다 더 많이 올리도록 되어 있으면, 칼날이 시작 위치(맨 위)에서 멈춥니다. 멈춘 경우 오류 기록에 남습니다.\n- 기본 메뉴를 삭제해도 앱을 다시 시작하면 다시 생기던 문제를 고쳤습니다.\n- 새로 설치하는 기기의 기본 메뉴 이름을 Tall, Grande로 바꿨습니다.",
+        "en": "- If a recipe lifts the blade further than it lowered it, the blade now stops at its starting (top) position. Each stop is recorded in the error history.\n- Deleted default menus no longer come back when the app restarts.\n- New installs name the default menus Tall and Grande."
+      }
+    },
+    {
       "versionName": "0.26.4",
       "versionCode": 2360499,
       "releasedAt": "2026-12-16T08:31:03Z",

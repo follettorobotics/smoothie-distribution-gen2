@@ -1,34 +1,9 @@
 {
   "stable": {
-    "versionName": "0.26.4",
-    "versionCode": 2360499
+    "versionName": "0.26.5",
+    "versionCode": 2360599
   },
-  "round": "0.26.5",
-  "wayback": {
-    "versionCode": 2360502,
-    "versionName": "0.26.4",
-    "apkUrl": "https://github.com/follettorobotics/smoothie-distribution-gen2/releases/download/v0.26.5-beta.1/smoothie-gen2-0.26.4-wayback.1.apk",
-    "sha256": "214a9863b0f784a9cd34881202803fdda005dce564f51f1f599a540de981bbfd",
-    "minVersionCode": 1,
-    "releasedAt": "2026-12-16T09:47:06Z",
-    "dbVersion": 25,
-    "sourceTag": "gen2-v0.26.4"
-  },
-  "betas": [
-    {
-      "versionCode": 2360501,
-      "versionName": "0.26.5-beta.1",
-      "apkUrl": "https://github.com/follettorobotics/smoothie-distribution-gen2/releases/download/v0.26.5-beta.1/smoothie-gen2-0.26.5-beta.1.apk",
-      "sha256": "6a0e25e31a19133f28b43f653c8b4fab79ae91f260335dea77f615147bd2182d",
-      "minVersionCode": 1,
-      "releaseNotes": "새 펌웨어(앱이 모터 전원을 켜고 끄는 펌웨어)를 지원합니다. 연결할 때 펌웨어 종류를 확인하므로 기존 펌웨어에서도 그대로 동작합니다.\n하드웨어 포트 매핑에 '모터 전원 (새 펌웨어)' 설정을 추가했습니다. X축과 Y·B축을 각각 항상 켜짐, 주문 중 켜짐, 움직일 때만 중에서 고를 수 있습니다.",
-      "notes": {
-        "ko": "새 펌웨어(앱이 모터 전원을 켜고 끄는 펌웨어)를 지원합니다. 연결할 때 펌웨어 종류를 확인하므로 기존 펌웨어에서도 그대로 동작합니다.\n하드웨어 포트 매핑에 '모터 전원 (새 펌웨어)' 설정을 추가했습니다. X축과 Y·B축을 각각 항상 켜짐, 주문 중 켜짐, 움직일 때만 중에서 고를 수 있습니다.",
-        "en": "Supports the new firmware, where the app switches motor power on and off. The app checks the firmware type when it connects, so it keeps working with the old firmware.\nAdded 'Motor power (new firmware)' to hardware port mapping: the X axis and the Y·B axes can each be set to Always on, On during orders, or Only while moving."
-      },
-      "releasedAt": "2026-12-16T09:47:06Z",
-      "dbVersion": 25,
-      "commit": "d5d539eef8a931f0908e97437e31e75cb04a29e6"
-    }
-  ]
+  "round": null,
+  "wayback": null,
+  "betas": []
 }
