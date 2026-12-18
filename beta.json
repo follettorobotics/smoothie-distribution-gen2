@@ -3,7 +3,32 @@
     "versionName": "0.26.5",
     "versionCode": 2360599
   },
-  "round": null,
-  "wayback": null,
-  "betas": []
+  "round": "0.26.6",
+  "wayback": {
+    "versionCode": 2360602,
+    "versionName": "0.26.5",
+    "apkUrl": "https://github.com/follettorobotics/smoothie-distribution-gen2/releases/download/v0.26.6-beta.1/smoothie-gen2-0.26.5-wayback.1.apk",
+    "sha256": "07afe04976c8d02d7980d2e0cdf573f5b001cbea4b52b26deb076e28749cb2d3",
+    "minVersionCode": 1,
+    "releasedAt": "2026-12-18T01:20:17Z",
+    "dbVersion": 25,
+    "sourceTag": "gen2-v0.26.5"
+  },
+  "betas": [
+    {
+      "versionCode": 2360601,
+      "versionName": "0.26.6-beta.1",
+      "apkUrl": "https://github.com/follettorobotics/smoothie-distribution-gen2/releases/download/v0.26.6-beta.1/smoothie-gen2-0.26.6-beta.1.apk",
+      "sha256": "33ed9c1b1f12aae5d9ebb9043658af4866e86fe403e67420a1dafec3c57d39d2",
+      "minVersionCode": 1,
+      "releaseNotes": "새 펌웨어(앱이 모터 전원을 켜고 끄는 펌웨어)를 지원합니다. 연결할 때 펌웨어 종류를 확인하므로 기존 펌웨어에서도 그대로 동작합니다.\n하드웨어 포트 매핑에 '모터 전원 (새 펌웨어)' 설정을 추가했습니다. X축과 Y·B축을 각각 항상 켜짐, 주문 중 켜짐, 움직일 때만 중에서 고를 수 있습니다.\n0.26.5의 수정 사항(칼날 올림 제한, 삭제한 기본 메뉴 유지, 기본 메뉴 이름 Tall·Grande)을 포함합니다.",
+      "notes": {
+        "ko": "새 펌웨어(앱이 모터 전원을 켜고 끄는 펌웨어)를 지원합니다. 연결할 때 펌웨어 종류를 확인하므로 기존 펌웨어에서도 그대로 동작합니다.\n하드웨어 포트 매핑에 '모터 전원 (새 펌웨어)' 설정을 추가했습니다. X축과 Y·B축을 각각 항상 켜짐, 주문 중 켜짐, 움직일 때만 중에서 고를 수 있습니다.\n0.26.5의 수정 사항(칼날 올림 제한, 삭제한 기본 메뉴 유지, 기본 메뉴 이름 Tall·Grande)을 포함합니다.",
+        "en": "Supports the new firmware, where the app switches motor power on and off. The app checks the firmware type when it connects, so it keeps working with the old firmware.\nAdded 'Motor power (new firmware)' to hardware port mapping: the X axis and the Y·B axes can each be set to Always on, On during orders, or Only while moving.\nIncludes the 0.26.5 fixes (blade lift limit, deleted default menus stay deleted, default menus named Tall and Grande)."
+      },
+      "releasedAt": "2026-12-18T01:20:17Z",
+      "dbVersion": 25,
+      "commit": "f9b4108e0b80209286449c64afe52f241ab05cd3"
+    }
+  ]
 }
