@@ -5,16 +5,31 @@
   },
   "round": "0.26.6",
   "wayback": {
-    "versionCode": 2360602,
+    "versionCode": 2360604,
     "versionName": "0.26.5",
-    "apkUrl": "https://github.com/follettorobotics/smoothie-distribution-gen2/releases/download/v0.26.6-beta.1/smoothie-gen2-0.26.5-wayback.1.apk",
-    "sha256": "07afe04976c8d02d7980d2e0cdf573f5b001cbea4b52b26deb076e28749cb2d3",
+    "apkUrl": "https://github.com/follettorobotics/smoothie-distribution-gen2/releases/download/v0.26.6-beta.2/smoothie-gen2-0.26.5-wayback.2.apk",
+    "sha256": "4b94c47e5400b6f50b6827383f2c057afa0083a109c0b4eed19a11388640d01e",
     "minVersionCode": 1,
-    "releasedAt": "2026-12-18T01:20:17Z",
+    "releasedAt": "2026-12-22T06:38:26Z",
     "dbVersion": 25,
     "sourceTag": "gen2-v0.26.5"
   },
   "betas": [
+    {
+      "versionCode": 2360603,
+      "versionName": "0.26.6-beta.2",
+      "apkUrl": "https://github.com/follettorobotics/smoothie-distribution-gen2/releases/download/v0.26.6-beta.2/smoothie-gen2-0.26.6-beta.2.apk",
+      "sha256": "d868d98fe9d0b150768a924d64928ab50e5675620c9c842de8b40d1ed0cb5451",
+      "minVersionCode": 1,
+      "releaseNotes": "정수 유량기를 지원합니다. 유량기 지원 펌웨어(v0.0.12-flow-sensor)가 필요하며, 기술자 설정의 출수량 보정에서 켤 수 있습니다.\n점주 설정의 정비에 정수량 보정을 추가했습니다. 컵에 받은 물의 양을 입력하면 정수량이 맞춰집니다.\n추출 중 물이 멈추면 무시, 주문 실패, 주문 실패 및 잠금 중에서 고를 수 있습니다.\n0.26.6-beta.1의 내용을 모두 포함합니다.",
+      "notes": {
+        "ko": "정수 유량기를 지원합니다. 유량기 지원 펌웨어(v0.0.12-flow-sensor)가 필요하며, 기술자 설정의 출수량 보정에서 켤 수 있습니다.\n점주 설정의 정비에 정수량 보정을 추가했습니다. 컵에 받은 물의 양을 입력하면 정수량이 맞춰집니다.\n추출 중 물이 멈추면 무시, 주문 실패, 주문 실패 및 잠금 중에서 고를 수 있습니다.\n0.26.6-beta.1의 내용을 모두 포함합니다.",
+        "en": "Supports a purified water flow sensor. It needs firmware with flow sensor support (v0.0.12-flow-sensor) and is turned on under water calibration in the technician settings.\nAdded Water amount calibration under Maintenance in the owner settings. Enter how much water came out to correct the amount.\nChoose what happens if water stops during a pour: ignore, fail the order, or fail the order and lock.\nIncludes everything in 0.26.6-beta.1."
+      },
+      "releasedAt": "2026-12-22T06:38:26Z",
+      "dbVersion": 25,
+      "commit": "2ca4b68f6489faa6b6d0680b1284b8e9386641a3"
+    },
     {
       "versionCode": 2360601,
       "versionName": "0.26.6-beta.1",
