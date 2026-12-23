@@ -5,16 +5,31 @@
   },
   "round": "0.26.6",
   "wayback": {
-    "versionCode": 2360606,
+    "versionCode": 2360608,
     "versionName": "0.26.5",
-    "apkUrl": "https://github.com/follettorobotics/smoothie-distribution-gen2/releases/download/v0.26.6-beta.3/smoothie-gen2-0.26.5-wayback.3.apk",
-    "sha256": "9cc7a87126a3bfa86857d64ad73cdd5daf381ad2e9900a15f74348bd48682067",
+    "apkUrl": "https://github.com/follettorobotics/smoothie-distribution-gen2/releases/download/v0.26.6-beta.4/smoothie-gen2-0.26.5-wayback.4.apk",
+    "sha256": "d85ea54b5bc48d732b5954d778252c1b59080745e4822e18baffee5a838e6538",
     "minVersionCode": 1,
-    "releasedAt": "2026-12-23T00:52:58Z",
+    "releasedAt": "2026-12-23T01:45:29Z",
     "dbVersion": 25,
     "sourceTag": "gen2-v0.26.5"
   },
   "betas": [
+    {
+      "versionCode": 2360607,
+      "versionName": "0.26.6-beta.4",
+      "apkUrl": "https://github.com/follettorobotics/smoothie-distribution-gen2/releases/download/v0.26.6-beta.4/smoothie-gen2-0.26.6-beta.4.apk",
+      "sha256": "a14577798b0e1b553fa49517fc5e2b00245a5d6503af6d1013604ccdc711d951",
+      "minVersionCode": 1,
+      "releaseNotes": "유량기를 사용할 때 하드웨어 포트 매핑의 정수 추출 테스트를 초 대신 mL로 할 수 있습니다. 주문과 같은 방식으로 추출하고 결과를 표시합니다.\n0.26.6-beta.3의 내용을 모두 포함합니다.",
+      "notes": {
+        "ko": "유량기를 사용할 때 하드웨어 포트 매핑의 정수 추출 테스트를 초 대신 mL로 할 수 있습니다. 주문과 같은 방식으로 추출하고 결과를 표시합니다.\n0.26.6-beta.3의 내용을 모두 포함합니다.",
+        "en": "With the flow sensor in use, the purified water test in hardware port mapping is now in mL instead of seconds. It pours the same way as an order and shows the result.\nIncludes everything in 0.26.6-beta.3."
+      },
+      "releasedAt": "2026-12-23T01:45:29Z",
+      "dbVersion": 25,
+      "commit": "9472f08a6a52bbf67bd27113abb06ae0e16f0865"
+    },
     {
       "versionCode": 2360605,
       "versionName": "0.26.6-beta.3",
